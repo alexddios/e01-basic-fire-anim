@@ -33,6 +33,6 @@ Necesita **JDK 25** o superior: `Main.java` usa un *main* de instancia (JEP 512)
 
 ## Documentación
 
-La documentación completa (algoritmo, paletas, hilos y referencia de clases) está en [`Documentacion/U1 - E01 - Fire Animation-basic.md`](../Documentacion/U1%20-%20E01%20-%20Fire%20Animation-basic.md).
+La documentación completa (algoritmo, paletas, hilos y referencia de clases) está en [`docs/U1 - E01 - Fire Animation-basic.md`](docs/U1%20-%20E01%20-%20Fire%20Animation-basic.md).
 
 Se puede probar en el navegador en [alexddios.github.io/proyectos/fuego](https://alexddios.github.io/proyectos/fuego).
